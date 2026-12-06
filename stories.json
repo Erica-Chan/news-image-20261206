@@ -1,0 +1,446 @@
+{
+ "also_on": [
+  {
+   "date": "3 DEC",
+   "headline": "Blast at Russia's main nuclear arms centre kills 5",
+   "id": 14,
+   "place": "Sarov, Russia",
+   "region": "EUROPE",
+   "result": "No radiation released, officials say"
+  },
+  {
+   "date": "6 DEC",
+   "headline": "Bitcoin slides to ~$43,200; Brent near $92",
+   "id": 15,
+   "place": "Global",
+   "region": "MARKETS",
+   "result": "BTC −24% in five sessions; gold ~$3,660"
+  },
+  {
+   "date": "1 DEC",
+   "headline": "Spain: PP wins with Vox majority; Sánchez quits as Socialist leader",
+   "id": 16,
+   "place": "Madrid, Spain",
+   "region": "EUROPE",
+   "result": "Centre-right takes power after 30 Nov vote"
+  },
+  {
+   "date": "2 DEC",
+   "headline": "Kim Jong Un wraps state visit to China",
+   "id": 17,
+   "place": "Beijing, China",
+   "region": "ASIA",
+   "result": "Xi pledges 'steadfast support'"
+  },
+  {
+   "date": "4 DEC",
+   "headline": "Gaza stabilisation force 'could enter within a month'",
+   "id": 18,
+   "place": "Gaza",
+   "region": "MIDDLE EAST",
+   "result": "Board of Peace head tells AP"
+  },
+  {
+   "date": "4 DEC",
+   "headline": "VP Sara Duterte testifies at her impeachment trial",
+   "id": 19,
+   "place": "Manila, Philippines",
+   "region": "ASIA",
+   "result": "Charged over unexplained wealth"
+  },
+  {
+   "date": "30 NOV",
+   "headline": "El Niño rains kill 34 in Ecuador",
+   "id": 20,
+   "place": "Ecuador",
+   "region": "S. AMERICA",
+   "result": "National emergencies declared"
+  },
+  {
+   "date": "1 DEC",
+   "headline": "Rebels seize Luvungi, push toward Uvira",
+   "id": 21,
+   "place": "South Kivu, DR Congo",
+   "region": "AFRICA",
+   "result": "Residents flee to Burundi"
+  },
+  {
+   "date": "3 DEC",
+   "headline": "UAE quits Sudan mediation Quad",
+   "id": 22,
+   "place": "Sudan",
+   "region": "AFRICA",
+   "result": "Khartoum welcomes the move"
+  },
+  {
+   "date": "5 DEC",
+   "headline": "Brentford hold Man City 1–1; Chelsea beat Liverpool 3–0",
+   "id": 23,
+   "place": "England",
+   "region": "SPORT",
+   "result": "Man Utd 3–1 Coventry after fan protest delay"
+  },
+  {
+   "date": "6 DEC",
+   "headline": "Czech PM Babis begins Vietnam visit",
+   "id": 24,
+   "place": "Hanoi, Vietnam",
+   "region": "EUROPE",
+   "result": "Official visit runs to 9 Dec"
+  },
+  {
+   "date": "5 DEC",
+   "headline": "Democrats seek leverage on Iran war in shutdown talks",
+   "id": 25,
+   "place": "Washington, USA",
+   "region": "N. AMERICA",
+   "result": "Funding fight tied to war powers"
+  },
+  {
+   "date": "2 DEC",
+   "headline": "Russian strike on Kyiv kills six",
+   "id": 26,
+   "place": "Kyiv, Ukraine",
+   "region": "EUROPE",
+   "result": "UK ambassador's residence damaged"
+  },
+  {
+   "date": "4 DEC",
+   "headline": "Sydney swelters past 40°C",
+   "id": 27,
+   "place": "Sydney, Australia",
+   "region": "OCEANIA",
+   "result": "Heatwave grips New South Wales"
+  },
+  {
+   "date": "4 DEC",
+   "headline": "30,000–40,000 Pakistani troops sent to bolster Saudi defences",
+   "id": 28,
+   "place": "Riyadh, Saudi Arabia",
+   "region": "MIDDLE EAST",
+   "result": "Egypt and Turkey also pledge support"
+  },
+  {
+   "date": "5 DEC",
+   "headline": "Calvert-Lewin scores 91st-minute winner for Leeds",
+   "id": 29,
+   "place": "Leeds, England",
+   "region": "SPORT",
+   "result": "Leeds 2–1 Ipswich; PSG 2–0 Toulouse"
+  }
+ ],
+ "date": "2026-12-06",
+ "date_check": "DATE CHECK — SUNDAY 6 DECEMBER 2026. Every story above is dated; the newest events are marked 6 DEC and the oldest 30 NOV. Nothing here is from before 30 November 2026.",
+ "day": "SUNDAY 6 DECEMBER 2026",
+ "leads": [
+  {
+   "body": "Pakistan says all gunmen are dead after the raid on Barrick's Reko Diq copper-gold mine. One Australian and two South Africans are among the eight hostages killed.",
+   "date": "6 DEC",
+   "headline": "Mine rescue ends: 8 hostages dead",
+   "id": 1,
+   "place": "Balochistan, Pakistan",
+   "region": "ASIA",
+   "result": "8 hostages dead · 7 gunmen killed · 950+ rescued",
+   "scene": "mine",
+   "source": "Pakistan PM / Foreign Office; Barrick; CBS"
+  },
+  {
+   "body": "A semi-trailer's tyres caught fire in the 2.4 km Jikeng tunnel, trapping 58 vehicles. All 26 dead were bus passengers; 10 were hurt and five people were detained.",
+   "date": "5 DEC",
+   "headline": "Tunnel fire kills 26, most on a bus",
+   "id": 2,
+   "place": "Fujian, China",
+   "region": "ASIA",
+   "result": "26 dead · 10 injured · 5 detained",
+   "scene": "tunnel",
+   "source": "CCTV / Xinhua"
+  },
+  {
+   "body": "The Saudi-led coalition says a Houthi ballistic missile struck the pier at Farasan Port, causing limited damage and no deaths. Coalition jets bombed Sanaa; 12 were hurt there.",
+   "date": "5 DEC",
+   "headline": "Houthi missile hits Saudi Red Sea port",
+   "id": 3,
+   "place": "Farasan Islands, Red Sea",
+   "region": "MIDDLE EAST",
+   "result": "Port pier hit · no deaths · 12 hurt in Sanaa",
+   "scene": "port",
+   "source": "Saudi-led coalition; Reuters"
+  }
+ ],
+ "legend": "● Confirmed by officials or wire reports   ◐ Claimed, not independently verified   ○ Markets, sport & scheduled events",
+ "map_pins": [
+  {
+   "label": "Reko Diq",
+   "n": 1,
+   "x": 0.8,
+   "y": 0.42
+  },
+  {
+   "label": "Fujian",
+   "n": 2,
+   "x": 0.85,
+   "y": 0.38
+  },
+  {
+   "label": "Farasan",
+   "n": 3,
+   "x": 0.6,
+   "y": 0.5
+  },
+  {
+   "label": "Hormuz",
+   "n": 4,
+   "x": 0.62,
+   "y": 0.44
+  },
+  {
+   "label": "Doha",
+   "n": 6,
+   "x": 0.58,
+   "y": 0.46
+  },
+  {
+   "label": "Fort Hood",
+   "n": 8,
+   "x": 0.16,
+   "y": 0.42
+  },
+  {
+   "label": "Banjul",
+   "n": 9,
+   "x": 0.42,
+   "y": 0.55
+  },
+  {
+   "label": "N. Cyprus",
+   "n": 10,
+   "x": 0.52,
+   "y": 0.36
+  },
+  {
+   "label": "Sarov",
+   "n": 14,
+   "x": 0.56,
+   "y": 0.28
+  },
+  {
+   "label": "Ecuador",
+   "n": 20,
+   "x": 0.24,
+   "y": 0.62
+  },
+  {
+   "label": "S. Kivu",
+   "n": 21,
+   "x": 0.5,
+   "y": 0.68
+  },
+  {
+   "label": "Kyiv",
+   "n": 26,
+   "x": 0.53,
+   "y": 0.3
+  },
+  {
+   "label": "Sydney",
+   "n": 27,
+   "x": 0.93,
+   "y": 0.78
+  },
+  {
+   "label": "Manila",
+   "n": 19,
+   "x": 0.88,
+   "y": 0.52
+  }
+ ],
+ "mid": [
+  {
+   "body": "A US F-16 went down near Hormuz on 4 Dec; its pilot was first pulled from the sea by a drone boat. On 6 Dec the US is examining a friendly-fire theory; Iran claims the same.",
+   "date": "6 DEC",
+   "headline": "F-16 probe: was it friendly fire?",
+   "id": 4,
+   "place": "Strait of Hormuz",
+   "region": "MIDDLE EAST",
+   "result": "Pilot safe · cause still unconfirmed",
+   "scene": "jet",
+   "source": "US CENTCOM; CBS; Military Times"
+  },
+  {
+   "body": "Iran's Revolutionary Guard says five oil tankers exploded and caught fire during ship-to-ship transfers on routes Tehran calls unauthorised. The claim is unverified.",
+   "date": "5 DEC",
+   "headline": "Iran: five tankers ablaze in Hormuz",
+   "id": 5,
+   "place": "Strait of Hormuz",
+   "region": "MIDDLE EAST",
+   "result": "Claim unverified · 3 vessels confirmed struck",
+   "scene": "tanker",
+   "source": "IRGC / IRIB; AP; UKMTO"
+  },
+  {
+   "body": "MI6 chief Blaise Metreweli told the Doha Forum that over 600,000 Russian troops have been killed in Ukraine since 2022, among 1.6m casualties, with 50,000 a month.",
+   "date": "5 DEC",
+   "headline": "MI6: 600,000 Russian troops killed",
+   "id": 6,
+   "place": "Doha, Qatar",
+   "region": "EUROPE",
+   "result": "600,000+ dead · 1.6m casualties · 50,000 a month",
+   "scene": "podium",
+   "source": "AP / MI6, Doha Forum"
+  },
+  {
+   "body": "At the Doha Forum, Iran's FM Abbas Araghchi said Tehran is ready to negotiate an end to the US war but trust is absent, and warned things 'can go out of control'.",
+   "date": "5 DEC",
+   "headline": "Iran: war made us stronger — deal possible",
+   "id": 7,
+   "place": "Doha, Qatar",
+   "region": "MIDDLE EAST",
+   "result": "Deal offered · no conditions set · trust the obstacle",
+   "scene": "talks",
+   "source": "AP; Al Jazeera; QNA"
+  },
+  {
+   "body": "Former US Army major Nidal Hasan was executed by firing squad at Fort Hood, the base where he shot dead 13 people in 2009 — the first such US military execution in decades.",
+   "date": "5 DEC",
+   "headline": "Fort Hood gunman executed by firing squad",
+   "id": 8,
+   "place": "Fort Hood, Texas",
+   "region": "N. AMERICA",
+   "result": "13 victims in 2009 · executed 5 Dec 2026",
+   "scene": "flag",
+   "source": "US Army; AP"
+  },
+  {
+   "body": "Gambians voted on 5 Dec with incumbent Adama Barrow favoured for a third term against six challengers. Polls closed at 17:00 GMT; the result is due on Sunday night.",
+   "date": "5 DEC",
+   "headline": "Gambia votes; Barrow seeks third term",
+   "id": 9,
+   "place": "Banjul, The Gambia",
+   "region": "AFRICA",
+   "result": "1.14m voters · result due Sun night",
+   "scene": "ballot",
+   "source": "Reuters; Al Jazeera"
+  },
+  {
+   "body": "Voters elect all 50 seats of the Assembly today, plus mayors, in the first joint general and local vote. Polls put the centre-left CTP close to the 26 seats it needs.",
+   "date": "6 DEC",
+   "headline": "Northern Cyprus votes for a new parliament",
+   "id": 10,
+   "place": "Northern Cyprus",
+   "region": "EUROPE",
+   "result": "227,642 voters · 50 seats · polls 08:00–18:00",
+   "scene": "ballot",
+   "source": "TRNC election board; CNA"
+  },
+  {
+   "body": "Reuters reports China used its Shiyan-33 satellite to fire a projectile at an Earth-launched missile in a late-October test — the first known attempt of its kind.",
+   "date": "4 DEC",
+   "headline": "China 'fired a weapon from space'",
+   "id": 11,
+   "place": "Orbit / Beijing",
+   "region": "ASIA",
+   "result": "First known space-fired intercept test · outcome unclear",
+   "scene": "satellite",
+   "source": "Reuters"
+  },
+  {
+   "body": "Nvidia told the SEC it cannot file its quarterly report on time and disclosed 'material weaknesses' in its financial controls. Shares fell 8% to $138.81.",
+   "date": "4 DEC",
+   "headline": "Nvidia misses its 10-Q; controls failed",
+   "id": 12,
+   "place": "Santa Clara, USA",
+   "region": "N. AMERICA",
+   "result": "Shares −8% · $138.81 · filing due 9 Dec",
+   "scene": "chip",
+   "source": "SEC filing; Motley Fool"
+  },
+  {
+   "body": "The US economy unexpectedly shed 6,000 jobs in November, against +86,000 expected, and September–October gains were cut by 78,000. The Fed decides on rates 9 Dec.",
+   "date": "4 DEC",
+   "headline": "US jobs: payrolls fall 6,000",
+   "id": 13,
+   "place": "Washington, USA",
+   "region": "N. AMERICA",
+   "result": "−6,000 jobs · jobless 4.0% · Fed decision 9 Dec",
+   "scene": "chart",
+   "source": "BLS; Reuters"
+  }
+ ],
+ "note": "Stories dated 5 Dec were confirmed or first widely reported on 5–6 Dec; stories dated 6 Dec happened or were first reported on 6 Dec 2026.",
+ "numbers_strip": [
+  {
+   "label": "dead in Fujian tunnel fire",
+   "n": "26"
+  },
+  {
+   "label": "hostages killed at Reko Diq mine",
+   "n": "8"
+  },
+  {
+   "label": "Russian troops killed, MI6 says",
+   "n": "600,000+"
+  },
+  {
+   "label": "tankers Iran says caught fire",
+   "n": "5"
+  },
+  {
+   "label": "Bitcoin, 6 Dec 00:07 UTC",
+   "n": "$43,195"
+  },
+  {
+   "label": "seats voted on in N. Cyprus",
+   "n": "50"
+  },
+  {
+   "label": "US payrolls, November",
+   "n": "-6,000"
+  },
+  {
+   "label": "rescued from Reko Diq mine",
+   "n": "950+"
+  }
+ ],
+ "regions": [
+  "ASIA",
+  "MIDDLE EAST",
+  "EUROPE",
+  "AFRICA",
+  "N. AMERICA",
+  "S. AMERICA",
+  "OCEANIA"
+ ],
+ "sources": "Sources: Reuters · AP · BBC · CBS · CCTV/Xinhua · US CENTCOM · Barrick · BLS · SEC filing · Doha Forum · TRNC election board. Figures as reported 6 Dec 2026, 00:00–08:00 UTC; where accounts differ, the conservative figure is printed.",
+ "standfirst": "A mine rescue ends in Pakistan, a tunnel fire kills 26 in China, and the Gulf war's shadow lengthens — as Northern Cyprus votes and Gambia counts.",
+ "timeline": [
+  {
+   "e": "Fujian tunnel fire begins",
+   "t": "FRI 15:50 UTC"
+  },
+  {
+   "e": "Gunmen storm Reko Diq mine, take hostages",
+   "t": "SAT 00:00"
+  },
+  {
+   "e": "Gambia polls close; count begins",
+   "t": "SAT 17:00 UTC"
+  },
+  {
+   "e": "Hasan executed at Fort Hood; MI6 gives 600,000 figure",
+   "t": "SAT"
+  },
+  {
+   "e": "Pakistan: mine rescue ends, 8 hostages dead",
+   "t": "SUN 00:03 UTC"
+  },
+  {
+   "e": "Northern Cyprus polls open",
+   "t": "SUN 08:00"
+  },
+  {
+   "e": "Gambia result due",
+   "t": "SUN night"
+  }
+ ],
+ "title": "The World in One Day — Sunday 6 December 2026"
+}
